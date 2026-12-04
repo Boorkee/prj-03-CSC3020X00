@@ -1,0 +1,4 @@
+<!doctype html>
+<!-- Shared layout, maintained by Brooke Andrie. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SprintBoard</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><a class="brand" href="/">SprintBoard</a>{% if request.session.get('user') %}<form action="/logout" method="post"><input type="hidden" name="csrf" value="{{ request.session.csrf }}"><button class="secondary">Log out</button></form>{% endif %}</header><main>{% block content %}{% endblock %}</main></body></html>
