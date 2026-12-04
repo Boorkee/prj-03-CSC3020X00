@@ -1,0 +1,27 @@
+# Local deployment, maintained by Brooke Andrie.
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://sprintboard:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@db/sprintboard
+      SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY}
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: sprintboard
+      POSTGRES_USER: sprintboard
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes:
+      - board_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sprintboard"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  board_data:
