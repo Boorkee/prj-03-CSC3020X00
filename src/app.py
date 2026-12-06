@@ -31,7 +31,7 @@ def create_app(url=None, secret=None):
     sessions = database(url or os.getenv('DATABASE_URL', 'sqlite:///sprintboard.db'))
 
     async def handle(request: Request):
-        action = request.scope['route_action'] if 'route_action' in request.scope else request.url.path
+        action = request.url.path
         owner = request.session.get('user')
         form = {}
         if request.method == 'POST':
