@@ -22,3 +22,5 @@ pygments==2.20.0
 iniconfig==2.3.0
 psycopg[binary]==3.2.13
 psycopg-binary==3.2.13
+colorama==0.4.6; sys_platform == "win32"
+tzdata==2025.3; sys_platform == "win32"

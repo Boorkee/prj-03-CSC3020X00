@@ -1,0 +1,5 @@
+digraph model {
+ graph [rankdir=LR, bgcolor=white, pad=.25]; node [shape=record, fontname="Arial", style=filled, fillcolor="#e7effa", color="#486283"]; edge [fontname="Arial", color="#486283"];
+ user [label="{User|id: int\lusername: str\lpassword_hash: str\l}"]; project [label="{Project|id: int\lowner_id: int\lname: str\l}"]; task [label="{Task|id: int\lproject_id: int\ltitle: str\ldescription: str\lstatus: str\l}"];
+ user -> project [taillabel="1", headlabel="0..*", label=" owns "]; project -> task [taillabel="1", headlabel="0..*", label=" contains "];
+}

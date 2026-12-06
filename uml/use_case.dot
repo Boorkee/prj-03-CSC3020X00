@@ -1,0 +1,8 @@
+digraph use_case {
+ graph [rankdir=LR, bgcolor="white", fontname="Arial", pad=.25];
+ node [fontname="Arial", shape=ellipse, style=filled, fillcolor="#e7effa", color="#486283"];
+ edge [color="#486283", arrowhead=none];
+ visitor [label="Visitor", shape=box, fillcolor=white]; user [label="Registered user", shape=box, fillcolor=white];
+ subgraph cluster_board {label="SprintBoard"; color="#9aacc5"; register [label="US#1 Register"]; login [label="US#2 Log in / out"]; projects [label="US#3 Manage projects"]; tasks [label="US#4 Manage tasks"]; status [label="US#5 Change status"]; progress [label="US#6 View progress"];}
+ visitor -> {register login}; user -> {login projects tasks status progress};
+}

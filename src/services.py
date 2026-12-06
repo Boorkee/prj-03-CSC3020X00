@@ -20,7 +20,9 @@ def hash_password(password, salt=None):
 
 
 def verify_password(password, stored):
-    return hmac.compare_digest(hash_password(password, stored.split(':')[0]), stored)
+    return hmac.compare_digest(
+        hash_password(password, stored.split(':')[0]), stored
+    )
 
 
 class BoardService:
@@ -30,7 +32,9 @@ class BoardService:
     def register(self, username, password):
         username = username.strip().lower()
         if not 3 <= len(username) <= 40 or not 8 <= len(password) <= 128:
-            raise ValueError('Use a 3–40 character username and 8–128 character password.')
+            raise ValueError(
+                'Use a 3–40 character username and 8–128 character password.'
+            )
         user = User(username=username, password_hash=hash_password(password))
         self.db.add(user)
         try:
@@ -41,13 +45,17 @@ class BoardService:
         return user
 
     def login(self, username, password):
-        user = self.db.scalar(select(User).where(User.username == username.strip().lower()))
+        user = self.db.scalar(
+            select(User).where(User.username == username.strip().lower())
+        )
         if user and verify_password(password, user.password_hash):
             return user
         raise ValueError('Invalid username or password.')
 
     def projects(self, owner):
-        return list(self.db.scalars(select(Project).where(Project.owner_id == owner)))
+        return list(self.db.scalars(
+            select(Project).where(Project.owner_id == owner)
+        ))
 
     def project(self, owner, project_id):
         project = self.db.get(Project, project_id)
@@ -59,7 +67,8 @@ class BoardService:
         name = name.strip()
         if not 1 <= len(name) <= 100:
             raise ValueError('Project name must be 1–100 characters.')
-        project = self.project(owner, project_id) if project_id else Project(owner_id=owner)
+        project = (self.project(owner, project_id) if project_id
+                   else Project(owner_id=owner))
         project.name = name
         self.db.add(project)
         self.db.commit()
@@ -67,7 +76,9 @@ class BoardService:
 
     def tasks(self, owner, project_id):
         self.project(owner, project_id)
-        return list(self.db.scalars(select(Task).where(Task.project_id == project_id)))
+        return list(self.db.scalars(
+            select(Task).where(Task.project_id == project_id)
+        ))
 
     def delete_project(self, owner, project_id):
         project = self.project(owner, project_id)
@@ -84,14 +95,16 @@ class BoardService:
             raise LookupError('Task not found.')
         return task
 
-    def save_task(self, owner, project_id, title, description, status, task_id=None):
+    def save_task(self, owner, project_id, title, description, status,
+                  task_id=None):
         self.project(owner, project_id)
         title = title.strip()
         if not 1 <= len(title) <= 120 or len(description) > 2000:
             raise ValueError('Invalid task title or description length.')
         if status not in STATUSES:
             raise ValueError('Invalid task status.')
-        task = self.task(owner, project_id, task_id) if task_id else Task(project_id=project_id)
+        task = (self.task(owner, project_id, task_id) if task_id
+                else Task(project_id=project_id))
         task.title, task.description, task.status = title, description, status
         self.db.add(task)
         self.db.commit()
