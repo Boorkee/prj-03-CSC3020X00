@@ -1,1 +1,1 @@
-# SprintBoard package, maintained by Brooke Andrie.
+# Package initialization for SprintBoard.

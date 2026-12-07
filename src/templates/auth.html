@@ -1,3 +1,3 @@
 {% extends 'base.html' %}
-{# Authentication form, maintained by Brooke Andrie. #}
+{# Authentication form template. #}
 {% block content %}<section class="panel auth"><h1>{{ 'Create account' if action == '/register' else 'Log in' }}</h1><form method="post"><input type="hidden" name="csrf" value="{{ request.session.csrf }}"><label>Username<input name="username" required maxlength="40" autocomplete="username"></label><label>Password<input name="password" type="password" required maxlength="128" autocomplete="{{ 'new-password' if action == '/register' else 'current-password' }}"></label><button>Continue</button></form><p>{% if action == '/register' %}<a href="/login">Already have an account?</a>{% else %}<a href="/register">Create an account</a>{% endif %}</p></section>{% endblock %}

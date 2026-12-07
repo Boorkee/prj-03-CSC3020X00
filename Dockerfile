@@ -1,4 +1,4 @@
-# Application container, maintained by Brooke Andrie.
+# Application container configuration maintained by Brooke Andrie.
 FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .

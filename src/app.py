@@ -1,4 +1,4 @@
-# Web routes for SprintBoard, maintained by Brooke Andrie.
+# HTTP routes for the SprintBoard application.
 import os
 import secrets
 from pathlib import Path

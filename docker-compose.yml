@@ -1,4 +1,4 @@
-# Local deployment, maintained by Brooke Andrie.
+# Local deployment configuration maintained by Brooke Andrie.
 services:
   web:
     build: .

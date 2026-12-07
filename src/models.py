@@ -1,4 +1,4 @@
-# Database models for SprintBoard, maintained by Brooke Andrie.
+# Database models for the SprintBoard application.
 from sqlalchemy import ForeignKey, String, Text, create_engine
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, sessionmaker
 

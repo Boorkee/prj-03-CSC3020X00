@@ -1,4 +1,4 @@
-# White-box and black-box tests, maintained by Brooke Andrie.
+# Tests for board workflows.
 import re
 from types import SimpleNamespace
 

@@ -1,4 +1,4 @@
-/* SprintBoard styling, maintained by Brooke Andrie. */
+/* Styles for the SprintBoard application. */
 * { box-sizing: border-box; }
 body { margin: 0; background: #f4f6fa; color: #243044; font: 16px system-ui, sans-serif; }
 header { background: #202c43; color: white; display: flex; justify-content: space-between; align-items: center; padding: 16px 5%; }

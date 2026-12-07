@@ -1,4 +1,4 @@
-# Application logic, maintained by Brooke Andrie.
+# Business logic for the SprintBoard application.
 import hashlib
 import hmac
 import secrets
