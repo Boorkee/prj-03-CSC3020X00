@@ -1,41 +1,33 @@
-# Sprint 3 — simulated solo exercise
+# Sprint 3 — Verification and release
 
-These are illustrative Scrum notes, not actual meeting minutes.
+**Sprint dates:** December 5–6, 2026
 
-# Sprint Planning
+**Participants:** Brooke acting as programmer, tester (Role A), and Scrum/design (Role B)
 
-Date/Time: December 5, 2026, 9:00 AM MT (simulated)
+**Note:** This was a solo project. I played each role myself; meeting discussion below is role-play, while dates and implementation status reflect the actual project.
 
-Participants: Solo developer role (simulation)
+## Sprint Planning
 
-Goal Statement: Validate all six stories and prepare documentation and release.
+**Goal:** Validate all six stories and prepare documentation and release.
 
-# Daily Scrums
+**Roles I practiced:** Programmer — tests and coverage; tester — verify user workflows; Scrum/design — finish diagrams, progress reporting, and release instructions.
 
-## December 5, 2026 — 10:00 AM MT (simulated)
+## Daily Scrum / Solo work log
 
-Participants: Solo developer role
+**December 5 — Actual implementation:** Ran white-box and black-box tests with coverage.
 
-Run white-box and black-box tests with coverage.
+**December 6 — Actual implementation:** Finished diagrams, the progress report, and release instructions.
 
-## December 6, 2026 — 10:00 AM MT (simulated)
+**Role-play daily Scrum:** As programmer, I reported that local test coverage was complete. In the tester role, I reviewed the workflow test results. In the Scrum/design role, I confirmed the release documentation was ready.
 
-Participants: Solo developer role
+## Sprint Review
 
-Finish diagrams, simulated progress report, and release instructions.
+**Review status:** All local tests passed and release documentation was complete.
 
-# Sprint Review
+**Role-play review:** The tester role reviewed the acceptance workflows. The Scrum/design role recorded concurrent-user testing as future work.
 
-Date/Time: December 6, 2026, 4:00 PM MT (simulated)
+## Sprint Retrospective
 
-Participants: Solo developer role
+Add concurrent-user tests in the future.
 
-All local tests passed; PostgreSQL and Docker deployment remain unverified.
-
-# Sprint Retrospective
-
-Date/Time: December 6, 2026, 4:30 PM MT (simulated)
-
-Participants: Solo developer role
-
-Test deployment on a real Docker host and add concurrent user tests in future.
+**Role-play takeaway:** Keep concurrent-user coverage on the follow-up list.

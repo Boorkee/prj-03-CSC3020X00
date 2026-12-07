@@ -1,41 +1,31 @@
-# Sprint 1 — simulated solo exercise
+# Sprint 1 — Foundation
 
-These are illustrative Scrum notes, not actual meeting minutes.
+**Sprint dates:** November 30–December 1, 2026
 
-# Sprint Planning
+**Participants:** Brooke acting as programmer, tester (Role A), and Scrum/design (Role B)
 
-Date/Time: November 30, 2026, 9:00 AM MT (simulated)
+**Note:** This was a solo project. I played each role myself; meeting discussion below is role-play, while dates and implementation status reflect the actual project.
 
-Participants: Solo developer role (simulation)
+## Sprint Planning
 
-Goal Statement: US#1–2; establish data models and service foundation.
+**Goal:** Establish the data models and service foundation for US#1–2.
 
-# Daily Scrums
+**Roles I practiced:** Programmer — models and password hashing; tester — identify account-flow checks; Scrum/design — plan the backlog and carry authentication UI forward.
 
-## November 30, 2026 — 10:00 AM MT (simulated)
+## Daily Scrum / Solo work log
 
-Participants: Solo developer role
+**Actual implementation:** Planned the backlog, implemented the data models and password hashing, and added service methods for projects and tasks. Browser authentication remained for the next sprint.
 
-Plan the backlog and implement models and password hashing. No blockers assumed.
+**Role-play daily Scrum:** As programmer, I reported progress on the model and service foundation. In the tester role, I noted that account flows would need end-to-end checks once the HTTP routes were in place. In the Scrum/design role, I recommended keeping service logic separate from routes.
 
-## December 1, 2026 — 10:00 AM MT (simulated)
+## Sprint Review
 
-Participants: Solo developer role
+**Review status:** The account service and model foundation were ready; US#1–2 were not yet complete end-to-end.
 
-Add service methods for projects and tasks. Browser authentication remains for the next sprint.
+**Role-play review:** The tester role identified end-to-end account flows as remaining work, while the Scrum/design role carried the authentication UI into Sprint 2.
 
-# Sprint Review
+## Sprint Retrospective
 
-Date/Time: December 1, 2026, 4:00 PM MT (simulated)
+Separating service logic from HTTP routes earlier would have helped. Authentication UI carried forward to the next sprint.
 
-Participants: Solo developer role
-
-Account service and model foundation are ready; US#1–2 are not yet complete end-to-end.
-
-# Sprint Retrospective
-
-Date/Time: December 1, 2026, 4:30 PM MT (simulated)
-
-Participants: Solo developer role
-
-Separate service logic from HTTP routes earlier. Carry authentication UI forward.
+**Role-play takeaway:** The tester role recommended preparing an account-flow checklist before browser authentication was added.

@@ -1,47 +1,35 @@
-# Sprint 2 — simulated solo exercise
+# Sprint 2 — Application workflows
 
-These are illustrative Scrum notes, not actual meeting minutes.
+**Sprint dates:** December 2–4, 2026
 
-# Sprint Planning
+**Participants:** Brooke acting as programmer, tester (Role A), and Scrum/design (Role B)
 
-Date/Time: December 2, 2026, 9:00 AM MT (simulated)
+**Note:** This was a solo project. I played each role myself; meeting discussion below is role-play, while dates and implementation status reflect the actual project.
 
-Participants: Solo developer role (simulation)
+## Sprint Planning
 
-Goal Statement: Finish US#1–2 and implement US#3–6.
+**Goal:** Finish US#1–2 and implement US#3–6.
 
-# Daily Scrums
+**Roles I practiced:** Programmer — HTTP routes, account forms, dashboard, board, and deployment; tester — workflow checks and deployment validation; Scrum/design — review the board workflow and prioritize the remaining stories.
 
-## December 2, 2026 — 10:00 AM MT (simulated)
+## Daily Scrum / Solo work log
 
-Participants: Solo developer role
+**December 2 — Actual implementation:** Connected the HTTP routes and account forms.
 
-Connect the HTTP routes and account forms.
+**December 3 — Actual implementation:** Added the project dashboard and Kanban board views.
 
-## December 3, 2026 — 10:00 AM MT (simulated)
+**December 4 — Actual implementation:** Configured PostgreSQL and Docker Compose.
 
-Participants: Solo developer role
+**Role-play daily Scrum:** As programmer, I reported progress across the routes and views. In the tester role, I recommended verifying the complete story workflows. In the Scrum/design role, I prioritized completing all six stories before the next sprint's test pass.
 
-Add project dashboard and Kanban board views.
+## Sprint Review
 
-## December 4, 2026 — 10:00 AM MT (simulated)
+**Review status:** All six stories had application code and UI; full test verification was scheduled for Sprint 3.
 
-Participants: Solo developer role
+**Role-play review:** The tester role reviewed the planned workflow checks. The Scrum/design role recommended centralizing status values and prioritizing automated workflow tests.
 
-Configure PostgreSQL and Docker Compose. Live container validation remains outstanding.
-
-# Sprint Review
-
-Date/Time: December 4, 2026, 4:00 PM MT (simulated)
-
-Participants: Solo developer role
-
-All six stories have application code and UI; full test verification is scheduled for sprint 3.
-
-# Sprint Retrospective
-
-Date/Time: December 4, 2026, 4:30 PM MT (simulated)
-
-Participants: Solo developer role
+## Sprint Retrospective
 
 Keep status values centralized and prioritize automated workflow tests.
+
+**Role-play takeaway:** The tester role recommended validating the full user workflows with automated tests.

@@ -1,7 +1,0 @@
-# Product backlog (simulation)
-1. Registration (3 points)
-2. Login/logout (3 points)
-3. Project management (5 points)
-4. Task management (5 points)
-5. Kanban status (5 points)
-6. Progress dashboard (3 points)

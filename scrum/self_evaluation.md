@@ -3,14 +3,12 @@ Rate each criterion from 1 (strongly disagree) to 5 (strongly agree) after revie
 
 | Criterion | Rating | Evidence / reflection |
 |---|---|---|
-| Meaningful contributions | | |
-| Value of contributions | | |
-| Collaboration | | |
-| Initiative and responsibility | | |
-| Communication and dependability | | |
-| Presence and availability | | |
-| Trust building | | |
-| Conflict resolution | | |
-| Decision-making | | |
-
-No actual teammates participated in this simulated solo project. Mark team-specific criteria not applicable if appropriate.
+| Meaningful contributions | 5 |
+| Value of contributions | 5 |
+| Collaboration | 3 |
+| Initiative and responsibility | 4 |
+| Communication and dependability | 5 |
+| Presence and availability | 5 |
+| Trust building | 4 |
+| Conflict resolution | 3 |
+| Decision-making | 5 |
