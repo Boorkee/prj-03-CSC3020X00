@@ -22,7 +22,7 @@
 
 ## Sprint Review
 
-**Review status:** All local tests passed and release documentation was complete.
+**Review status:** All local tests passed, Docker Compose deployment was verified, and release documentation was complete.
 
 **Role-play review:** The tester role reviewed the acceptance workflows. The Scrum/design role recorded concurrent-user testing as future work.
 
